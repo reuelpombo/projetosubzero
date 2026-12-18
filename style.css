@@ -1,0 +1,468 @@
+/* ==================== VARIAVEIS DE CORES (BASEADAS NO LOGOTIPO SUBZERO) ==================== */
+/* AQUI AJUSTE AS CORES DO SITE SE NECESSARIO >>>> */
+:root {
+  --bg-main: #1b2026;          /* Fundo principal escuro do logotipo Subzero */
+  --bg-surface: #222831;       /* Superfície de cards e seções alternadas */
+  --bg-footer: #0b132b;        /* Fundo escuro profundo estilo Orbit */
+  --bg-footer-deep: #070d1f;
+
+  --text-primary: #f4f7fa;     /* Texto principal claro */
+  --text-secondary: #b4c0ce;   /* Texto secundário */
+  --text-muted: #7f8c9b;
+
+  --orange-main: #ff7b00;      /* Laranja do logotipo Subzero */
+  --orange-bright: #ff9914;
+  --orange-dark: #d95d00;
+
+  --blue-main: #1e78c8;        /* Azul metálico do logotipo Subzero */
+  --blue-bright: #3b9eff;
+  --blue-dark: #124e87;
+
+  --whatsapp-green: #25d366;   /* Botão verde do WhatsApp */
+  --whatsapp-hover: #1ebe5d;
+
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+}
+
+/* ==================== RESET & BASE ==================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+/* AQUI TROQUE A FONTE PRINCIPAL DO SITE >>>> */
+body {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+h1, h2, h3, h4 {
+  /* AQUI TROQUE A FONTE DOS TITULOS >>>> */
+  font-family: "Space Grotesk", "Plus Jakarta Sans", sans-serif;
+  line-height: 1.2;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ==================== NAVBAR ==================== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(27, 32, 38, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.navbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 76px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand__logo {
+  height: 46px;
+  width: auto;
+  object-fit: contain;
+}
+
+.brand__fallback {
+  align-items: center;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.brand__sub {
+  color: var(--orange-main);
+}
+
+.brand__zero {
+  color: var(--blue-bright);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.nav-links a {
+  color: var(--text-secondary);
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--orange-bright);
+}
+
+/* ==================== HERO SECTION ==================== */
+.hero {
+  padding: 72px 0;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(255, 123, 0, 0.14), transparent 42%),
+    radial-gradient(circle at 85% 30%, rgba(30, 120, 200, 0.16), transparent 45%),
+    var(--bg-main);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 36px;
+  align-items: center;
+}
+
+.hero__content {
+  min-width: 0;
+}
+
+.hero__badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--blue-bright);
+  background-color: rgba(30, 120, 200, 0.14);
+  border: 1px solid rgba(59, 158, 255, 0.3);
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 20px;
+}
+
+.hero__title {
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  margin-bottom: 18px;
+}
+
+.hero__subtitle {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  max-width: 560px;
+  margin-bottom: 30px;
+}
+
+/* Botão "VAMOS AUTOMATIZAR?" com seta laranja */
+.btn-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border: 2px solid var(--orange-main);
+  padding: 15px 28px;
+  border-radius: var(--radius-md);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 8px 24px rgba(255, 123, 0, 0.16);
+}
+
+.btn-cta:hover {
+  background-color: var(--orange-main);
+  color: #111418;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(255, 123, 0, 0.32);
+}
+
+.btn-cta__arrow {
+  color: var(--orange-bright);
+  font-size: 1.3rem;
+  font-weight: 800;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.btn-cta:hover .btn-cta__arrow {
+  color: #111418;
+  transform: translateX(5px);
+}
+
+/* Imagem destaque lateral no Hero (ajustada para caber inteira sem estourar) */
+/* AQUI AJUSTE A LARGURA MAXIMA DA IMAGEM DO HERO SE QUISER MAIOR OU MENOR >>>> */
+.hero-media {
+  min-width: 0;
+  width: 100%;
+  max-width: 520px;
+  justify-self: center;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+.hero-media__img {
+  width: 100%;
+  max-height: 340px;
+  object-fit: contain;
+  background-color: #161b22;
+}
+
+/* ==================== SERVICOS ==================== */
+.services {
+  padding: 84px 0;
+  background-color: var(--bg-main);
+}
+
+.section-header {
+  max-width: 680px;
+  margin-bottom: 44px;
+}
+
+.section-title {
+  font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+.services-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.service-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--blue-main);
+  border-radius: var(--radius-md);
+  padding: 22px 24px;
+  transition: transform 0.2s ease, border-left-color 0.2s ease;
+}
+
+.service-item:hover {
+  transform: translateY(-3px);
+  border-left-color: var(--orange-main);
+}
+
+.service-item__num {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--orange-bright);
+  background-color: rgba(255, 123, 0, 0.12);
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+
+.service-item__body h3 {
+  font-size: 1.15rem;
+  margin-bottom: 6px;
+}
+
+.service-item__body p {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+}
+
+/* ==================== SECAO FINAL WHATSAPP (ESTILO REFERENCIA) ==================== */
+.whatsapp-cta-section {
+  padding: 86px 0;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(30, 120, 200, 0.22), transparent 65%),
+    var(--bg-footer);
+  border-top: 1px solid var(--border-subtle);
+  text-align: center;
+}
+
+.whatsapp-cta__box {
+  max-width: 720px;
+}
+
+.whatsapp-cta__title {
+  font-size: clamp(1.85rem, 3.8vw, 2.75rem);
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.whatsapp-cta__text {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  margin-bottom: 34px;
+}
+
+.btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background-color: var(--whatsapp-green);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding: 16px 32px;
+  border-radius: 10px;
+  box-shadow: 0 0 28px rgba(37, 211, 102, 0.35);
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-whatsapp:hover {
+  background-color: var(--whatsapp-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 0 36px rgba(37, 211, 102, 0.52);
+}
+
+.btn-whatsapp--highlight {
+  animation: pulseRing 1.4s ease;
+}
+
+@keyframes pulseRing {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+  }
+  100% {
+    box-shadow: 0 0 0 20px rgba(37, 211, 102, 0);
+  }
+}
+
+/* ==================== RODAPE ESTILO ORBIT ==================== */
+.footer {
+  background-color: var(--bg-footer-deep);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 64px 0 32px;
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 40px;
+  padding-bottom: 44px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer__title {
+  font-size: 1.5rem;
+  color: var(--orange-main);
+  margin-bottom: 12px;
+}
+
+.footer__desc {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  max-width: 340px;
+}
+
+.footer__heading {
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.footer__list li {
+  margin-bottom: 10px;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.footer__list a {
+  transition: color 0.2s ease;
+}
+
+.footer__list a:hover {
+  color: var(--blue-bright);
+}
+
+.footer__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-top: 24px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.footer__bottom a:hover {
+  color: var(--orange-bright);
+}
+
+/* ==================== RESPONSIVIDADE ==================== */
+@media (max-width: 900px) {
+  .hero__grid,
+  .footer__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-media {
+    max-width: 100%;
+  }
+
+  .services-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .hero {
+    padding: 56px 0 48px;
+  }
+
+  .btn-cta,
+  .btn-whatsapp {
+    width: 100%;
+    padding: 15px 20px;
+    font-size: 0.95rem;
+  }
+}

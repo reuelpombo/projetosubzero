@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- AQUI TROQUE O TITULO DA PAGINA >>>> -->
+  <title>SUBZERO — Soluções Tecnológicas | Automação Empresarial</title>
+
+  <!-- Fontes modernas (Plus Jakarta Sans & Space Grotesk) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ==================== CABECALHO / NAVBAR ==================== -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="#topo" class="brand" aria-label="Subzero Soluções Tecnológicas">
+        <!-- AQUI COLOQUE O CAMINHO/ARQUIVO DO LOGOTIPO DO TOPO >>>> -->
+        <img
+          src="./img/logosubzero.jpeg"
+          alt="Logo Subzero Soluções Tecnológicas"
+          class="brand__logo"
+          onerror="this.style.display='none'; document.getElementById('logo-fallback').style.display='flex';"
+        />
+        <!-- Fallback caso a imagem não carregue -->
+        <span id="logo-fallback" class="brand__fallback" style="display: none;">
+          <span class="brand__sub">SUB</span><span class="brand__zero">ZERO</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#automatizar">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== CONTEUDO PRINCIPAL (LANDING PAGE) ==================== -->
+  <main id="topo">
+    <!-- SECAO HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="hero__badge">SUBZERO · SOLUÇÕES TECNOLÓGICAS</span>
+
+          <!-- AQUI ESCREVA O TITULO PRINCIPAL >>>> -->
+          <h1 class="hero__title">NOSSO FOCO? AUTOMATIZAR O SEU NEGOCIO</h1>
+
+          <!-- AQUI ESCREVA O SUBTITULO / DESCRICAO DO HERO >>>> -->
+          <p class="hero__subtitle">
+            Transformamos processos manuais em fluxos inteligentes, rápidos e escaláveis para a sua empresa crescer com segurança.
+          </p>
+
+          <div class="hero__actions">
+            <!-- Botão que leva ao final da landing page -->
+            <a href="#automatizar" id="btn-vamos-automatizar" class="btn-cta">
+              <!-- AQUI ALTERE O TEXTO DO BOTAO PRINCIPAL >>>> -->
+              <span>VAMOS AUTOMATIZAR?</span>
+              <span class="btn-cta__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- IMAGEM DESTAQUE NO LUGAR DO ANTIGO CARD SISTEMAS & AUTOMAÇÃO -->
+        <!-- AQUI TROQUE O CAMINHO DA IMAGEM DO HERO SE PRECISAR >>>> -->
+        <div class="hero-media">
+          <img
+            src="./img/logotipo2subzero.jpeg"
+            alt="Subzero Soluções Tecnológicas"
+            class="hero-media__img"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- SECAO DE SERVICOS ESPECIALIZADOS -->
+    <section id="servicos" class="services">
+      <div class="container">
+        <div class="section-header">
+          <!-- AQUI ESCREVA O TITULO DA SECAO DE SERVICOS >>>> -->
+          <h2 class="section-title">Serviços especializados realizados pela Subzero</h2>
+          <!-- AQUI ESCREVA A DESCRICAO DA SECAO DE SERVICOS >>>> -->
+          <p class="section-subtitle">
+            Soluções completas para estruturar, automatizar e proteger a operação digital do seu negócio.
+          </p>
+        </div>
+
+        <!-- LISTA DE SERVICOS: Sites, aplicativos, engenharia software, planejamento, segurança, suporte 24h -->
+        <ul class="services-list">
+          <!-- AQUI EDITE O ITEM 1 (SITES) >>>> -->
+          <li class="service-item">
+            <span class="service-item__num">01</span>
+            <div class="service-item__body">
+              <h3>Sites</h3>
+              <p>Landing pages e sites institucionais rápidos, responsivos e focados em conversão.</p>
+            </div>
+          </li>
+
+          <!-- AQUI EDITE O ITEM 2 (APLICATIVOS) >>>> -->
+          <li class="service-item">
+            <span class="service-item__num">02</span>
+            <div class="service-item__body">
+              <h3>Aplicativos</h3>
+              <p>Aplicações web e mobile intuitivas para conectar clientes, equipes e vendas.</p>
+            </div>
+          </li>
+
+          <!-- AQUI EDITE O ITEM 3 (ENGENHARIA DE SOFTWARE) >>>> -->
+          <li class="service-item">
+            <span class="service-item__num">03</span>
+            <div class="service-item__body">
+              <h3>Engenharia software</h3>
+              <p>Arquitetura de sistemas, automações, APIs e bancos de dados escaláveis e confiáveis.</p>
+            </div>
+          </li>
+
+          <!-- AQUI EDITE O ITEM 4 (PLANEJAMENTO) >>>> -->
+          <li class="service-item">
+            <span class="service-item__num">04</span>
+            <div class="service-item__body">
+              <h3>Planejamento</h3>
+              <p>Mapeamento de processos, diagnóstico de gargalos e cronograma estratégico de implantação.</p>
+            </div>
+          </li>
+
+          <!-- AQUI EDITE O ITEM 5 (SEGURANCA) >>>> -->
+          <li class="service-item">
+            <span class="service-item__num">05</span>
+            <div class="service-item__body">
+              <h3>Segurança</h3>
+              <p>Boas práticas de proteção de dados, controle de acessos e estabilidade operacional.</p>
+            </div>
+          </li>
+
+          <!-- AQUI EDITE O ITEM 6 (SUPORTE 24H) >>>> -->
+          <li class="service-item">
+            <span class="service-item__num">06</span>
+            <div class="service-item__body">
+              <h3>Suporte 24h</h3>
+              <p>Atendimento contínuo para manter seus sistemas e automações sempre ativos.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== FINAL DA LANDING PAGE: BLOCO WHATSAPP ==================== -->
+    <section id="automatizar" class="whatsapp-cta-section">
+      <div class="container whatsapp-cta__box">
+        <!-- AQUI TROQUE O TITULO DO BLOCO WHATSAPP >>>> -->
+        <h2 class="whatsapp-cta__title">Vamos automatizar a sua operação hoje?</h2>
+
+        <!-- AQUI TROQUE A DESCRICAO DO BLOCO WHATSAPP >>>> -->
+        <p class="whatsapp-cta__text">
+          Fale com um especialista da Subzero pelo WhatsApp e descubra como automatizar processos e acelerar os resultados da sua empresa.
+        </p>
+
+        <!-- BOTAO VERDE DO WHATSAPP (ESTILO DA REFERENCIA) -->
+        <!-- AQUI COLOQUE O NUMERO DA EMPRESA >>>> (formato internacional no href, ex: 5551999990000) -->
+        <a
+          id="whatsapp-link"
+          href="https://wa.me/5551999990000?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Subzero%20e%20quero%20automatizar%20meu%20neg%C3%B3cio!"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-whatsapp"
+        >
+          <span class="btn-whatsapp__icon" aria-hidden="true">
+            <!-- Ícone telefone/WhatsApp -->
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.24 1.01l-2.2 2.2z"/>
+            </svg>
+          </span>
+          <!-- AQUI COLOQUE O NUMERO DA EMPRESA >>>> (texto visível no botão) -->
+          <span id="whatsapp-label">Falar no WhatsApp · (51) 99999-0000</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== RODAPE ESTILO ORBIT (CONTATOS E INFORMACOES) ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <!-- Coluna 1: Marca e resumo -->
+        <div class="footer__brand-col">
+          <!-- AQUI TROQUE O TITULO DO RODAPÉ >>>> -->
+          <h3 class="footer__title">SUBZERO</h3>
+          <!-- AQUI ESCREVA A DESCRICAO DA EMPRESA NO RODAPE >>>> -->
+          <p class="footer__desc">
+            Subzero é o ecossistema de soluções tecnológicas e automação focado em eficiência, escala e inteligência para empresas.
+          </p>
+        </div>
+
+        <!-- Coluna 2: Soluções / Serviços -->
+        <div class="footer__col">
+          <!-- AQUI TROQUE O TITULO DA COLUNA 2 DO RODAPE >>>> -->
+          <h4 class="footer__heading">SOLUÇÕES</h4>
+          <ul class="footer__list">
+            <!-- AQUI EDITE OS LINKS DA COLUNA 2 >>>> -->
+            <li><a href="#servicos">Sites e Aplicativos</a></li>
+            <li><a href="#servicos">Engenharia de Software</a></li>
+            <li><a href="#servicos">Planejamento e Automação</a></li>
+            <li><a href="#servicos">Segurança Digital</a></li>
+            <li><a href="#servicos">Suporte 24h</a></li>
+          </ul>
+        </div>
+
+        <!-- Coluna 3: Contato (celular, email, redes) -->
+        <div class="footer__col">
+          <!-- AQUI TROQUE O TITULO DA COLUNA DE CONTATO >>>> -->
+          <h4 class="footer__heading">CONTATO</h4>
+          <ul class="footer__list footer__contact">
+            <!-- AQUI COLOQUE O NUMERO DA EMPRESA >>>> -->
+            <li><a href="tel:+5551999990000">(51) 99999-0000</a></li>
+            <!-- AQUI COLOQUE O CELULAR SECUNDARIO DA EMPRESA >>>> -->
+            <li><a href="tel:+555133330000">(51) 3333-0000</a></li>
+            <!-- AQUI COLOQUE O EMAIL DA EMPRESA >>>> -->
+            <li><a href="mailto:contato@subzerosolucoes.com.br">contato@subzerosolucoes.com.br</a></li>
+            <!-- AQUI COLOQUE O ARROBA / REDE SOCIAL DA EMPRESA >>>> -->
+            <li><a href="#automatizar">@subzerosolucoes</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <!-- AQUI TROQUE O TEXTO DE COPYRIGHT DO RODAPE >>>> -->
+        <p>© 2026 Subzero Soluções Tecnológicas. Todos os direitos reservados.</p>
+        <!-- AQUI TROQUE O TEXTO DIREITO DO RODAPE >>>> -->
+        <a href="#topo">subzerosolucoes.com.br →</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
